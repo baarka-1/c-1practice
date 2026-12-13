@@ -44,19 +44,24 @@ namespace student_calculator2
                 MessageBox.Show("enter name");
                 return;
             }
+
+            if(studentname.Any(char.IsDigit))
+            {
+                MessageBox.Show("name can not contain numbers");
+                return;
+            }
             if(!char.IsUpper(studentname[0])||
                     !studentname.All(c => char.IsLetter(c) || c == ' '))
             {
-                MessageBox.Show("magaca waaa inuu ka bilowdaa capital letters iyo xarfo bisna lasoo galiyaa");
+                MessageBox.Show("must have capital letter");
                 return;
                     
             }
-
-                   
-                    
-
-
-          
+            if (studentname.Length < 3)
+            {
+                MessageBox.Show(" name must have at least 3 characters");
+                return;
+            }
 
             try
             {
