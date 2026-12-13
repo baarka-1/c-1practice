@@ -1,0 +1,11 @@
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\bin\Debug\student calculator2.exe.config
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\bin\Debug\student calculator2.exe
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\bin\Debug\student calculator2.pdb
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\obj\Debug\student calculator2.csproj.AssemblyReference.cache
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\obj\Debug\student_calculator2.Form1.resources
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\obj\Debug\student_calculator2.Properties.Resources.resources
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\obj\Debug\student calculator2.csproj.GenerateResource.cache
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\obj\Debug\student calculator2.csproj.CoreCompileInputs.cache
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\obj\Debug\student calculator2.exe
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\obj\Debug\student calculator2.pdb
+C:\Users\hp\Music\practice chapter 4 c#\student calculator2\student calculator2\obj\Debug\student calculator2.exe.config

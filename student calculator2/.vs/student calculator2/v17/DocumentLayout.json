@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Music\\practice chapter 4 c#\\student calculator2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{240F3F32-E59C-47BC-9C67-1B99249E6D19}|student calculator2\\student calculator2.csproj|C:\\Users\\hp\\Music\\practice chapter 4 c#\\student calculator2\\student calculator2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{240F3F32-E59C-47BC-9C67-1B99249E6D19}|student calculator2\\student calculator2.csproj|solutionrelative:student calculator2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{240F3F32-E59C-47BC-9C67-1B99249E6D19}|student calculator2\\student calculator2.csproj|c:\\users\\hp\\music\\practice chapter 4 c#\\student calculator2\\student calculator2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{240F3F32-E59C-47BC-9C67-1B99249E6D19}|student calculator2\\student calculator2.csproj|solutionrelative:student calculator2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Music\\practice chapter 4 c#\\student calculator2\\student calculator2\\Form1.cs",
+              "RelativeDocumentMoniker": "student calculator2\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\Music\\practice chapter 4 c#\\student calculator2\\student calculator2\\Form1.cs",
+              "RelativeToolTip": "student calculator2\\Form1.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwDoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T04:47:24.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Music\\practice chapter 4 c#\\student calculator2\\student calculator2\\Form1.cs",
+              "RelativeDocumentMoniker": "student calculator2\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\Music\\practice chapter 4 c#\\student calculator2\\student calculator2\\Form1.cs [Design]",
+              "RelativeToolTip": "student calculator2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T04:30:57.057Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
